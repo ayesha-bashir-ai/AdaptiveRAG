@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+vectorstore/*
+!vectorstore/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+.venv/
+venv/
+.streamlit/
+*.log

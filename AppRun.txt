@@ -1,0 +1,18 @@
+.\venv\Scripts\Activate
+
+uvicorn backend.main:app --reload --port 8000
+
+streamlit run frontend/streamlit_app.py
+http://localhost:8501/
+
+
+
+Ask these first — should answer from the PDF only (📄)
+Who is the CEO of Acme Robotics?
+What was Acme Robotics' total revenue in Q1 2026?
+How many items per hour can the AutoPick-3000 pick?
+What risk did management identify for Q2 2026 production?
+
+Then ask this — should trigger the web fallback (🌐)
+
+Who is the current president of France?
